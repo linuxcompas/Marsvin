@@ -1,4 +1,4 @@
-package PACKAGE_NAME;
+package Marsvin;
 
 public class MarsvinRace {
 }
